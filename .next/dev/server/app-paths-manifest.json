@@ -1,0 +1,4 @@
+{
+  "/(frontend)/page": "app/(frontend)/page.js",
+  "/(frontend)/projects/[slug]/page": "app/(frontend)/projects/[slug]/page.js"
+}

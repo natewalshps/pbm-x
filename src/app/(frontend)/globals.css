@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+:root {
+  --bg: #0b0f16;
+  --panel: #121826;
+  --panel-border: #212a3b;
+  --text: #e6e9ef;
+  --text-dim: #99a3b3;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.rag-green { color: #22c55e; }
+.rag-amber { color: #f59e0b; }
+.rag-red { color: #ef4444; }
+.rag-unknown { color: #6b7280; }
+
+.rag-dot {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 9999px;
+}
+.rag-dot.rag-green { background: #22c55e; }
+.rag-dot.rag-amber { background: #f59e0b; }
+.rag-dot.rag-red { background: #ef4444; }
+.rag-dot.rag-unknown { background: #6b7280; }

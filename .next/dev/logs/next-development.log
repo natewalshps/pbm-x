@@ -1,0 +1,18 @@
+{"timestamp":"00:00:06.882","source":"Server","level":"LOG","message":"- Experiments (use with caution):"}
+{"timestamp":"00:00:06.882","source":"Server","level":"LOG","message":"  ⨯ turbopackServerFastRefresh"}
+{"timestamp":"00:00:06.882","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:25.268","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:07:28.121","source":"Server","level":"LOG","message":"✓ Compiled in 1303ms"}
+{"timestamp":"00:23:08.825","source":"Server","level":"LOG","message":"✓ Compiled in 160ms"}
+{"timestamp":"00:23:09.461","source":"Server","level":"LOG","message":"Generating import map"}
+{"timestamp":"00:23:09.484","source":"Server","level":"LOG","message":"No new imports found, skipping writing import map"}
+{"timestamp":"00:23:27.117","source":"Server","level":"LOG","message":"✓ Compiled in 26ms"}
+{"timestamp":"00:23:27.319","source":"Server","level":"LOG","message":"Generating import map"}
+{"timestamp":"00:23:27.333","source":"Server","level":"LOG","message":"No new imports found, skipping writing import map"}
+{"timestamp":"00:24:03.701","source":"Server","level":"LOG","message":"✓ Compiled in 40ms"}
+{"timestamp":"00:24:03.916","source":"Server","level":"LOG","message":"Generating import map"}
+{"timestamp":"00:24:03.930","source":"Server","level":"LOG","message":"No new imports found, skipping writing import map"}
+{"timestamp":"00:24:09.663","source":"Server","level":"LOG","message":"✓ Compiled in 41ms"}
+{"timestamp":"00:24:09.807","source":"Server","level":"LOG","message":"Generating import map"}
+{"timestamp":"00:24:09.822","source":"Server","level":"LOG","message":"No new imports found, skipping writing import map"}
+{"timestamp":"00:24:14.745","source":"Server","level":"LOG","message":"✓ Compiled in 50ms"}

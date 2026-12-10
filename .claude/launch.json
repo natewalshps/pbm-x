@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "optum-dashboard",
+      "runtimeExecutable": "/bin/bash",
+      "runtimeArgs": ["scripts/dev-with-node22.sh"],
+      "port": 3000
+    }
+  ]
+}
